@@ -1,26 +1,26 @@
 class Dbf < Formula
   desc "Configuration tool for Debian hosts"
   homepage "https://github.com/mofelee/debianform"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mofelee/debianform/releases/download/v0.4.0/dbf_v0.4.0_darwin_arm64.tar.gz"
-      sha256 "cdc7bd7fdd45b312b54d253c85b86ceedefa806fd27fb518a90bdc92250264a1"
+      url "https://github.com/mofelee/debianform/releases/download/v0.5.0/dbf_v0.5.0_darwin_arm64.tar.gz"
+      sha256 "6adfd439e69caa5e860e16d141874fc9f54715b1c5b167b3714a382abe23e764"
     else
-      url "https://github.com/mofelee/debianform/releases/download/v0.4.0/dbf_v0.4.0_darwin_amd64.tar.gz"
-      sha256 "88d8b8c7cc62e19c89be4a3f0d3068d7c0892071bb94bc9ec904c10fd421c9c0"
+      url "https://github.com/mofelee/debianform/releases/download/v0.5.0/dbf_v0.5.0_darwin_amd64.tar.gz"
+      sha256 "3bbfc847dc7d088bcc27ffda6ade5c1fb8f7439c1fa84f67dee6a78b0db18eb8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mofelee/debianform/releases/download/v0.4.0/dbf_v0.4.0_linux_arm64.tar.gz"
-      sha256 "a83f3a9bd084989689f6b5829f0b35e781c10a7362b26158aa44b3a9a07953ce"
+      url "https://github.com/mofelee/debianform/releases/download/v0.5.0/dbf_v0.5.0_linux_arm64.tar.gz"
+      sha256 "e7bf0bfc269949e85190ef78d6798bd03198010d5e5788fd3b4e6d637e5104a5"
     else
-      url "https://github.com/mofelee/debianform/releases/download/v0.4.0/dbf_v0.4.0_linux_amd64.tar.gz"
-      sha256 "9a4fa69c94d1a2a2f61011bb558ee8ab441a500c37939ce8d4ca852ba5f84f0e"
+      url "https://github.com/mofelee/debianform/releases/download/v0.5.0/dbf_v0.5.0_linux_amd64.tar.gz"
+      sha256 "56fb567bfe449aa869e033b784f864ff30b77856afc7afd99472e991fa992dd2"
     end
   end
 

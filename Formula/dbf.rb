@@ -1,32 +1,32 @@
 class Dbf < Formula
   desc "Configuration tool for Debian hosts"
   homepage "https://github.com/mofelee/debianform"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mofelee/debianform/releases/download/v0.8.0/dbf_v0.8.0_darwin_arm64.tar.gz"
-      sha256 "fac059a6506bca0b5e70c74eb3a967c8122417cee309750e79187bf819533489"
+      url "https://github.com/mofelee/debianform/releases/download/v0.8.1/dbf_v0.8.1_darwin_arm64.tar.gz"
+      sha256 "21af89818d4b2d13fb962d4bf1defe462a1c729d97a4c8385958de64bf8cf31e"
     else
-      url "https://github.com/mofelee/debianform/releases/download/v0.8.0/dbf_v0.8.0_darwin_amd64.tar.gz"
-      sha256 "9f94fd451bcaf799daa0aee23e617fd104b8241318ff0595fe44b5158be9c84b"
+      url "https://github.com/mofelee/debianform/releases/download/v0.8.1/dbf_v0.8.1_darwin_amd64.tar.gz"
+      sha256 "8c74be580a0b55eb90b92e464592ca830ee1e31a74f4fb0250589b56035ace96"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mofelee/debianform/releases/download/v0.8.0/dbf_v0.8.0_linux_arm64.tar.gz"
-      sha256 "84a8850efb406ee94de58883caafbb55834816ad833222aa8b8a600f9a997887"
+      url "https://github.com/mofelee/debianform/releases/download/v0.8.1/dbf_v0.8.1_linux_arm64.tar.gz"
+      sha256 "2f56de97e5a9469fe96a9d10356b9bce326fbe4cbe1ec1778e27a3d9ad2686f8"
     else
-      url "https://github.com/mofelee/debianform/releases/download/v0.8.0/dbf_v0.8.0_linux_amd64.tar.gz"
-      sha256 "9d455b00d051c519d07864f8fd68189da1e063b8c834c3d366b9c77ca837eca8"
+      url "https://github.com/mofelee/debianform/releases/download/v0.8.1/dbf_v0.8.1_linux_amd64.tar.gz"
+      sha256 "c703b8dcaae82f792b52e749629fcc8d4e3095af00bf124e6ea36f7a8dced976"
     end
   end
 
   def install
     bin.install "dbf"
-    pkgshare.install "README.md", "README.zh-CN.md", "docs", "examples"
+    pkgshare.install "README.md", "README.zh-CN.md", "CHANGELOG.md", "CHANGELOG.zh-CN.md", "SECURITY.md", "SECURITY.zh-CN.md", "docs", "examples"
   end
 
   test do
